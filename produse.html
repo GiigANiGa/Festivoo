@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop — Festivo</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="produse.css" />
+  </head>
+  <body>
+    <div id="nav-placeholder"></div>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <nav class="breadcrumb">
+            <a href="index.html">Acasa</a>
+            <span class="breadcrumb-sep">/</span>
+            <span>Shop</span>
+          </nav>
+          <h1 class="page-hero__title">Tot shopul</h1>
+          <p class="page-hero__sub">
+            Peste 500 de produse premium pentru petrecerea ta perfecta.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-sm">
+        <div class="container">
+          <!-- Filter bar -->
+          <div class="filter-bar">
+            <button class="filter-chip active" data-cat="Toate">Toate</button>
+            <button class="filter-chip" data-cat="Baloane">Baloane</button>
+            <button class="filter-chip" data-cat="Decoruri">Decoruri</button>
+            <button class="filter-chip" data-cat="Vesela">Vesela</button>
+            <button class="filter-chip" data-cat="Confetti">Confetti</button>
+            <button class="filter-chip" data-cat="Lumanari">Lumanari</button>
+            <button class="filter-chip" data-cat="Seturi">Seturi</button>
+            <button class="filter-chip" data-cat="Accesorii">Accesorii</button>
+            <button class="filter-chip filter-chip-fav">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                />
+              </svg>
+              Favorite
+            </button>
+            <select class="filter-select">
+              <option value="recomandat">Sorteaza: Recomandat</option>
+              <option value="pret-asc">Pret crescator</option>
+              <option value="pret-desc">Pret descrescator</option>
+              <option value="nou">Noutatile</option>
+              <option value="oferte">Oferte</option>
+            </select>
+          </div>
+
+          <!-- Product Grid — rendered by JS -->
+          <div class="grid-4" id="shop-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <div id="toast" class="toast"></div>
+
+    <script src="Js/nav.js"></script>
+    <script src="Js/shared.js"></script>
+    <script src="Js/produse.js"></script>
+  </body>
+</html>

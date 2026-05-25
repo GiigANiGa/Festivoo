@@ -1,0 +1,145 @@
+/* ================================================
+   categorii.css — styles extracted from categorii.html
+   ================================================ */
+
+/* Page Hero */
+.page-hero__title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 400;
+  margin-bottom: 0.5rem;
+}
+
+.page-hero__sub {
+  color: var(--text-light);
+  font-size: 0.9rem;
+}
+
+/* Featured 2-column grid */
+.cat-grid-featured {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Medium 4-column grid spacing */
+.cat-grid-medium {
+  margin-bottom: 1.5rem;
+}
+
+/* Cat card color variants */
+.cat-card--blush {
+  background: var(--blush);
+}
+.cat-card--sage {
+  background: var(--sage);
+}
+.cat-card--lavender {
+  background: var(--lavender);
+}
+.cat-card--butter {
+  background: var(--butter);
+}
+.cat-card--dark {
+  background: var(--text-dark);
+  display: block;
+}
+
+/* Featured (large) card aspect ratio */
+.cat-card--featured {
+  aspect-ratio: 16 / 7;
+}
+
+/* Medium card aspect ratio */
+.cat-card--medium {
+  aspect-ratio: 3 / 3.5;
+}
+
+/* Wide (full-width) card aspect ratio */
+.cat-card--wide {
+  aspect-ratio: 16 / 5;
+}
+
+/* Image placeholders */
+.img-placeholder {
+  position: absolute;
+  inset: 0;
+  font-size: 5rem;
+}
+
+.img-placeholder--blush {
+  background: var(--blush);
+}
+.img-placeholder--sage {
+  background: var(--sage);
+}
+.img-placeholder--lavender {
+  background: var(--lavender);
+  font-size: 3.5rem;
+}
+.img-placeholder--butter {
+  background: var(--butter);
+  font-size: 3.5rem;
+}
+
+/* Cat name size variants */
+.cat-name--large {
+  font-size: 1.8rem;
+}
+.cat-name--xlarge {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Wide card: dark background image overlay */
+.cat-card__bg-img {
+  position: absolute;
+  inset: 0;
+  background: var(--text-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 6rem;
+  opacity: 0.15;
+}
+
+/* Left-to-right gradient overlay for wide card */
+.cat-overlay--left {
+  background: linear-gradient(
+    to right,
+    rgba(26, 20, 16, 0.8) 0%,
+    rgba(26, 20, 16, 0.3) 60%,
+    transparent 100%
+  );
+}
+
+/* Cat info vertically centered (used on wide card) */
+.cat-info--centered {
+  bottom: 50%;
+  transform: translateY(50%);
+  right: auto;
+  max-width: 500px;
+}
+
+/* Description text inside wide card */
+.cat-desc {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+}
+
+/* Inspiratie / themes section */
+.section--white {
+  background: var(--white);
+  padding: 4rem 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.section-header .section-sub {
+  margin: 0 auto;
+}

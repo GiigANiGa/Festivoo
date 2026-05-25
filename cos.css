@@ -1,0 +1,127 @@
+/* ================================================
+   cos.css — styles extracted from cos.html
+   ================================================ */
+
+/* Page Hero */
+.page-hero__title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 400;
+}
+
+/* Empty cart state */
+.cart-empty {
+  display: none;
+  text-align: center;
+  padding: 4rem 0;
+}
+
+.cart-empty__icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.cart-empty__title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+}
+
+.cart-empty__sub {
+  color: var(--text-light);
+  margin-bottom: 2rem;
+}
+
+/* Cart bottom actions row */
+.cart-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+/* Free shipping note */
+.summary-free-shipping {
+  font-size: 0.78rem;
+  color: var(--sage-dark);
+  margin-top: -0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Promo button */
+.promo-btn {
+  padding: 10px 18px;
+  font-size: 0.82rem;
+}
+
+/* Checkout button */
+.btn--checkout {
+  width: 100%;
+  justify-content: center;
+  padding: 14px;
+  font-size: 0.95rem;
+}
+
+/* Secure payment row */
+.summary-secure {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.summary-secure__text {
+  font-size: 0.78rem;
+  color: var(--text-light);
+}
+
+/* Payment badges row */
+.summary-payments {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.payment-badge {
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.72rem;
+  color: var(--text-light);
+}
+
+/* Product card image bg variants */
+.product-img-wrap--blush {
+  background: var(--blush);
+}
+.product-img-wrap--sage {
+  background: var(--sage);
+}
+.product-img-wrap--lavender {
+  background: var(--lavender);
+}
+
+.img-placeholder--blush {
+  background: var(--blush);
+}
+.img-placeholder--sage {
+  background: var(--sage);
+}
+.img-placeholder--lavender {
+  background: var(--lavender);
+}
+
+/* Frequently bought section */
+.section--white {
+  background: var(--white);
+  padding: 4rem 0;
+}
+
+.section-header--left {
+  margin-bottom: 2rem;
+}

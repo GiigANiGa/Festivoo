@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coș de cumpărături — Festivo</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="cos.css" />
+  </head>
+  <body>
+    <div id="nav-placeholder"></div>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <nav class="breadcrumb">
+            <a href="index.html">Acasă</a>
+            <span class="breadcrumb-sep">/</span>
+            <span>Coș</span>
+          </nav>
+          <h1 class="page-hero__title">Coșul tău</h1>
+        </div>
+      </section>
+
+      <div class="container">
+        <div class="cart-grid">
+          <!-- Cart items -->
+          <div>
+            <div id="cart-empty" class="cart-empty">
+              <div class="cart-empty__icon">🛍️</div>
+              <h3 class="cart-empty__title">Coșul este gol</h3>
+              <p class="cart-empty__sub">Nu ai adăugat încă niciun produs.</p>
+              <a href="produse.html" class="btn btn-dark">Explorează shopul</a>
+            </div>
+
+            <div id="cart-list"></div>
+
+            <div class="cart-actions">
+              <a href="produse.html" class="btn btn-outline"
+                >← Continuă cumpărăturile</a
+              >
+            </div>
+          </div>
+
+          <!-- Summary -->
+          <div class="cart-summary">
+            <h2 class="summary-title">Sumar comandă</h2>
+
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <span id="cart-subtotal">0 lei</span>
+            </div>
+            <div class="summary-row">
+              <span>Livrare</span>
+              <span id="cart-shipping">20 lei</span>
+            </div>
+            <div class="summary-free-shipping">
+              Livrare gratuită la comenzi peste 200 lei
+            </div>
+            <div class="summary-row summary-total">
+              <span>Total</span>
+              <span id="cart-total">20 lei</span>
+            </div>
+
+            <div class="promo-input">
+              <input type="text" placeholder="Cod promoțional" />
+              <button
+                class="btn btn-dark promo-btn"
+                onclick="showToast('Cod aplicat!')"
+              >
+                Aplică
+              </button>
+            </div>
+
+            <button class="btn btn-dark btn--checkout" onclick="checkout()">
+              Finalizează comanda →
+            </button>
+
+            <div class="summary-secure">
+              <span class="summary-secure__text"
+                >Plată securizată · SSL · GDPR</span
+              >
+            </div>
+
+            <div class="summary-payments">
+              <div class="payment-badge">VISA</div>
+              <div class="payment-badge">Mastercard</div>
+              <div class="payment-badge">PayPal</div>
+              <div class="payment-badge">Ramburs</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Frequently bought -->
+      <section class="section section--white">
+        <div class="container">
+          <div class="section-header--left">
+            <span class="section-label">Completează comanda</span>
+            <h2 class="section-title">Adaugă și acestea</h2>
+          </div>
+          <div class="grid-4">
+            <div class="product-card" onclick="window.location = 'produs.html'">
+              <div class="product-img-wrap product-img-wrap--blush">
+                <div class="img-placeholder img-placeholder--blush">
+                  <img src="images/Produse/ConfettiProduse.jpg" alt="" />
+                </div>
+              </div>
+              <div class="product-info">
+                <div class="product-cat">Confetti</div>
+                <div class="product-name">Confetti Auriu 200g</div>
+                <div class="product-footer">
+                  <span class="product-price">28 lei</span>
+                  <button
+                    class="btn-add"
+                    onclick="
+                      event.stopPropagation();
+                      addToCart(3, 'Confetti Auriu', '28 lei', 'Confetti');
+                      renderCart();
+                    "
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card" onclick="window.location = 'produs.html'">
+              <div class="product-img-wrap product-img-wrap--sage">
+                <div class="img-placeholder img-placeholder--sage">
+                  <img src="images/Produse/GoldenCandle_1.png" alt="" />
+                </div>
+              </div>
+              <div class="product-info">
+                <div class="product-cat">Lumânări</div>
+                <div class="product-name">Lumânări Cifre Aurii</div>
+                <div class="product-footer">
+                  <span class="product-price">22 lei</span>
+                  <button
+                    class="btn-add"
+                    onclick="
+                      event.stopPropagation();
+                      addToCart(
+                        4,
+                        'Lumânări Cifre Aurii',
+                        '22 lei',
+                        'Lumânări',
+                      );
+                      renderCart();
+                    "
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card" onclick="window.location = 'produs.html'">
+              <div class="product-img-wrap product-img-wrap--lavender">
+                <div class="img-placeholder img-placeholder--lavender">
+                  <img src="images/Produse/GoldenCUps_1.png" alt="" />
+                </div>
+              </div>
+              <div class="product-info">
+                <div class="product-cat">Veselă</div>
+                <div class="product-name">Pahare Aurii x10</div>
+                <div class="product-footer">
+                  <span class="product-price">29 lei</span>
+                  <button
+                    class="btn-add"
+                    onclick="
+                      event.stopPropagation();
+                      addToCart(7, 'Pahare Aurii', '29 lei', 'Veselă');
+                      renderCart();
+                    "
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card" onclick="window.location = 'produs.html'">
+              <div class="product-img-wrap">
+                <div class="img-placeholder">
+                  <img
+                    src="images/Produse/HappyBirthdayBannerPink_1.png"
+                    alt=""
+                  />
+                </div>
+              </div>
+              <div class="product-info">
+                <div class="product-cat">Decoruri</div>
+                <div class="product-name">Banner Happy Birthday</div>
+                <div class="product-footer">
+                  <span class="product-price">45 lei</span>
+                  <button
+                    class="btn-add"
+                    onclick="
+                      event.stopPropagation();
+                      addToCart(
+                        2,
+                        'Banner Happy Birthday',
+                        '45 lei',
+                        'Decoruri',
+                      );
+                      renderCart();
+                    "
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <div id="toast" class="toast"></div>
+
+    <script src="Js/nav.js"></script>
+    <script src="Js/shared.js"></script>
+    <script src="Js/cos.js"></script>
+    <script>
+      function checkout() {
+        if (cart.length === 0) {
+          showToast("Adaugă produse în coș mai întâi!");
+          return;
+        }
+        cart = [];
+        saveCart();
+        renderCart();
+        showToast("Comandă plasată cu succes! Mulțumim!");
+      }
+    </script>
+  </body>
+</html>

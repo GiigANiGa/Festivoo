@@ -1,0 +1,241 @@
+/* ── FESTIVO — Promo Modal ──
+   Adaugă în style.css
+*/
+
+/* ─ Overlay ─ */
+.promo-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(30, 24, 20, 0.55);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+.promo-overlay.visible {
+  opacity: 1;
+  pointer-events: all;
+}
+
+/* ─ Modal box ─ */
+.promo-modal {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  width: 100%;
+  max-width: 760px;
+  min-height: 440px;
+  background: #fdfaf6;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.22);
+  transform: translateY(28px) scale(0.97);
+  transition:
+    transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.4s ease;
+  opacity: 0;
+}
+.promo-overlay.visible .promo-modal {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+}
+
+/* ─ Close button ─ */
+.promo-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 10;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.85);
+  color: var(--text-dark, #1e1814);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+.promo-close:hover {
+  background: #fff;
+  transform: scale(1.1);
+}
+
+/* ─ Left image side ─ */
+.promo-img-side {
+  position: relative;
+  overflow: hidden;
+}
+.promo-img-side img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.promo-img-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    160deg,
+    rgba(245, 210, 210, 0.3) 0%,
+    rgba(30, 24, 20, 0.45) 100%
+  );
+}
+.promo-img-label {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.85);
+  letter-spacing: 0.04em;
+}
+
+/* ─ Right content side ─ */
+.promo-content-side {
+  padding: 2.5rem 2.2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0;
+}
+
+.promo-eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-mid, #8a7e76);
+  margin-bottom: 0.75rem;
+  display: block;
+}
+
+.promo-headline {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.9rem, 3.5vw, 2.5rem);
+  font-weight: 400;
+  line-height: 1.15;
+  color: var(--text-dark, #1e1814);
+  margin-bottom: 1rem;
+}
+.promo-headline em {
+  font-style: italic;
+  color: #c07a7a;
+}
+
+.promo-body {
+  font-size: 0.85rem;
+  color: var(--text-mid, #8a7e76);
+  line-height: 1.65;
+  margin-bottom: 1.5rem;
+}
+
+/* ─ Code box ─ */
+.promo-code-box {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--blush, #f5d2d2);
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.25rem;
+}
+.promo-code-label {
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-mid, #8a7e76);
+  white-space: nowrap;
+}
+.promo-code {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text-dark, #1e1814);
+  letter-spacing: 0.06em;
+  flex: 1;
+}
+.promo-copy-btn {
+  border: none;
+  background: var(--text-dark, #1e1814);
+  color: var(--cream, #fdfaf6);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition:
+    opacity 0.2s,
+    transform 0.15s;
+  white-space: nowrap;
+}
+.promo-copy-btn:hover {
+  opacity: 0.85;
+}
+.promo-copy-btn:active {
+  transform: scale(0.96);
+}
+.promo-copy-btn.copied {
+  background: #6a9e7a;
+}
+
+/* ─ CTA button ─ */
+.promo-cta {
+  display: block;
+  text-align: center;
+  background: var(--text-dark, #1e1814);
+  color: var(--cream, #fdfaf6);
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 14px 24px;
+  border-radius: 10px;
+  transition: opacity 0.2s;
+  margin-bottom: 0.75rem;
+}
+.promo-cta:hover {
+  opacity: 0.85;
+}
+
+/* ─ Skip link ─ */
+.promo-skip {
+  background: none;
+  border: none;
+  font-size: 0.78rem;
+  color: var(--text-light, #b0a49c);
+  cursor: pointer;
+  text-align: center;
+  text-decoration: underline;
+  font-family: "DM Sans", sans-serif;
+  transition: color 0.2s;
+}
+.promo-skip:hover {
+  color: var(--text-mid, #8a7e76);
+}
+
+/* ─ Mobile ─ */
+@media (max-width: 600px) {
+  .promo-modal {
+    grid-template-columns: 1fr;
+    max-width: 380px;
+    min-height: unset;
+  }
+  .promo-img-side {
+    height: 180px;
+  }
+  .promo-content-side {
+    padding: 1.75rem 1.5rem;
+  }
+}

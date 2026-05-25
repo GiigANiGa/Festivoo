@@ -1,0 +1,80 @@
+/* ================================================
+   produse.css — styles extracted from produse.html
+   ================================================ */
+
+/* Page Hero */
+.page-hero__title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 400;
+  margin-bottom: 0.5rem;
+}
+
+.page-hero__sub {
+  color: var(--text-light);
+  font-size: 0.9rem;
+}
+
+/* Favourite button on product card */
+.fav-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(4px);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-mid);
+  transition:
+    color 0.2s,
+    transform 0.15s;
+  z-index: 2;
+}
+
+.fav-btn:hover {
+  transform: scale(1.15);
+  color: #e05c7a;
+}
+
+.fav-btn.active {
+  color: #e05c7a;
+}
+
+/* Favourite badge in nav */
+.fav-btn-nav {
+  position: relative;
+}
+
+.fav-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: var(--blush-dark, #d4748c);
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Filter chip — favourites variant */
+.filter-chip-fav {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.filter-chip-fav svg {
+  width: 13px;
+  height: 13px;
+}

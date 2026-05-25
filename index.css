@@ -1,0 +1,155 @@
+/* ── Adaugă acestea în style.css ──
+   Înlocuiesc toate stilurile inline din index.html
+*/
+
+/* ─ Layout helpers ─ */
+.section-no-top {
+  padding-top: 0;
+}
+.section-white {
+  background: var(--white);
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+.section-dark {
+  background: var(--text-dark);
+  padding: 5rem 0;
+}
+
+/* ─ Section header (flex, space-between) ─ */
+.section-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 2.5rem;
+}
+.section-header-center {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* ─ Button size variant ─ */
+.btn-sm {
+  padding: 10px 22px;
+  font-size: 0.82rem;
+}
+
+/* ─ Hero image background ─ */
+.hero-img-bg {
+  background: var(--blush);
+}
+
+/* ─ Category card color variants ─ */
+.cat-card-blush {
+  background: var(--blush);
+}
+.cat-card-sage {
+  background: var(--sage);
+}
+.cat-card-lavender {
+  background: var(--lavender);
+}
+.cat-card-butter {
+  background: var(--butter);
+}
+
+.cat-img-placeholder {
+  position: absolute;
+  inset: 0;
+  font-size: 4rem;
+}
+.cat-img-blush {
+  background: var(--blush);
+}
+.cat-img-sage {
+  background: var(--sage);
+}
+.cat-img-lavender {
+  background: var(--lavender);
+}
+.cat-img-butter {
+  background: var(--butter);
+}
+
+/* ─ Product card image background variants ─ */
+.product-img-sage {
+  background: var(--sage);
+}
+.product-img-lavender {
+  background: var(--lavender);
+}
+.product-img-butter {
+  background: var(--butter);
+}
+
+.img-placeholder-sage {
+  background: var(--sage);
+}
+.img-placeholder-lavender {
+  background: var(--lavender);
+}
+.img-placeholder-butter {
+  background: var(--butter);
+}
+
+/* ─ Promo banner ─ */
+.promo-banner {
+  background: var(--blush);
+  border-radius: var(--radius-lg);
+  padding: 4rem 3rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2rem;
+  align-items: center;
+}
+.promo-title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 400;
+  color: var(--text-dark);
+  margin-bottom: 0.75rem;
+}
+.promo-desc {
+  font-size: 0.9rem;
+  color: var(--text-mid);
+  margin-bottom: 0;
+}
+.promo-desc strong {
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+/* ─ Why us section ─ */
+.why-item {
+  text-align: center;
+  padding: 1.5rem;
+}
+.why-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.why-title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 400;
+  color: var(--cream);
+  margin-bottom: 0.75rem;
+}
+.why-sub {
+  font-size: 0.9rem;
+  color: rgba(253, 250, 246, 0.5);
+  max-width: 400px;
+  margin: 0 auto;
+}
+.why-name {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.2rem;
+  color: var(--cream);
+  margin-bottom: 0.5rem;
+  font-weight: 400;
+}
+.why-desc {
+  font-size: 0.82rem;
+  color: rgba(253, 250, 246, 0.5);
+}
